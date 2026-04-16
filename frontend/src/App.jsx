@@ -3,9 +3,14 @@ import { AuthProvider } from "./contexts/AuthContext";
 import Routes from "./Routes";
 
 function App() {
+  console.log("App component loaded"); // added log
+
   return (
     <AuthProvider>
-      <Routes />
+      <div>
+        {/* Added wrapper div */}
+        <Routes />
+      </div>
     </AuthProvider>
   );
 }
